@@ -16,6 +16,12 @@ MAKEFUN_OUTPUT_DIR=/tmp/cerita-pendek-out node main.ts
 
 Program membuat direktori tujuan bila belum ada, lalu menulis cerita dalam UTF-8 ke `entry.txt`. Jika `MAKEFUN_OUTPUT_DIR` tidak disetel, direktori tujuan adalah `/output`. Teks keluaran selalu sama dan tidak memiliki newline di akhir.
 
+## Tentang cerita
+
+Kios ini menampung bayangan yang pergi saat pemiliknya berhenti melakukan hal yang paling ia sukai. Mira mengenali bayangannya yang masih menari, lalu memberanikan diri bergerak lagi setelah kematian ibunya. Pertemuan itu mengubah rasa kehilangan menjadi langkah kecil untuk kembali hidup.
+
+Cerita sepanjang **901 karakter**, termasuk spasi dan pemisah paragraf, berlangsung di satu lokasi dengan dua tokoh manusia: Mira dan nenek penjaga kios. Dinding putih penuh bayangan yang bergerak sendiri memberi gambar pembuka yang kuat. Lampion, asap sate, tarian Mira, dan bayangan yang melompat turun ke kakinya membentuk urutan visual yang mudah dianimasikan; musik pasar yang berhenti menandai akhir pertemuan mereka.
+
 ## Lisensi
 
 [MIT](LICENSE).
